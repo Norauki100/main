@@ -32,14 +32,6 @@
       "author": "norus-studio",
       "summary": "メモをテーブルに貼る",
       "icon": "alca-sticky/icon.svg"
-    },
-    {
-      "id": "point-sequencer",
-      "name": "PointSequencer",
-      "version": "26.11.1.0",
-      "author": "norus-studio",
-      "summary": "ドラムやメロディーを並べて曲を作る",
-      "icon": "point-sequencer/icon.svg"
     }
   ]
 }
