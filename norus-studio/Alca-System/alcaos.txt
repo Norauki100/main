@@ -1,1 +1,1 @@
-<alca-latest> "0.1.5"
+<alca-latest> "0.1.6"
